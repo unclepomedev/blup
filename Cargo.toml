@@ -9,7 +9,7 @@ repository = "https://github.com/unclepomedev/blup"
 
 [dependencies]
 anyhow = "1.0.105"
-clap = { version = "4.6.9", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 console = "0.16.6"
 directories = "6.0.0"
 futures-util = "0.3.34"
@@ -20,10 +20,10 @@ tar = "0.4.46"
 tempfile = "3.27.0"
 tokio = { version = "1.54.1", features = ["full"] }
 xz2 = "0.1.7"
-zip = "9.8.2"
-toml = "1.2.2"
+zip = "9.9.0"
+toml = "1.2.3"
 chrono = "0.4.45"
-sha2 = "0.11.1"
+sha2 = "0.11.2"
 hex = "0.4.3"
 
 [dev-dependencies]
