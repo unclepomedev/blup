@@ -10,7 +10,7 @@ repository = "https://github.com/unclepomedev/blup"
 [dependencies]
 anyhow = "1.0.105"
 clap = { version = "4.6.10", features = ["derive"] }
-console = "0.16.6"
+console = "0.16.7"
 directories = "6.0.0"
 futures-util = "0.3.34"
 indicatif = "0.18.6"
